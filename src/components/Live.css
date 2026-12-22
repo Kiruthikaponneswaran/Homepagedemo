@@ -1,0 +1,17 @@
+.status { justify-content:flex-end; background:var(--panel); color:var(--muted); }
+.status b { color:#fff; font-size:18px; }
+.live { display:grid; grid-template-columns:3fr 1fr; gap:28px; align-items:start; }
+.player { position:relative; aspect-ratio:16/10; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; color:var(--muted); letter-spacing:3px; }
+.tag { position:absolute; top:16px; left:16px; letter-spacing:0; }
+.watch-on { padding:16px 16px 0; color:var(--muted); border-top:1px solid var(--border); }
+.channels { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; padding:16px; }
+.channels .btn { display:flex; flex-direction:column; align-items:center; gap:10px; min-width:0; }
+.channels img { height:40px; max-width:100%; object-fit:contain; }
+.channels .selected { border-color:var(--blue); }
+aside h2 { font-size:15px; margin-bottom:14px; }
+aside article { display:flex; gap:14px; padding:14px; border-bottom:1px solid var(--border); }
+aside article img { width:80px; height:48px; object-fit:cover; border-radius:6px; }
+aside h3 { font-size:13px; }
+aside article.first { flex-direction:column; }
+aside article.first img { width:100%; height:auto; }
+.all { width:100%; margin-top:12px; }
