@@ -7,3 +7,11 @@ nav a.active { color:#fff; border-bottom:3px solid var(--blue); }
 header .row { padding-left: 3%; padding-right: 3%; }
 nav { gap: 13px; font-size: 11px; }
 .socials .watch { padding: 10px 16px; }
+.socials .menu { display:none; }
+@media (max-width:900px) {
+  .socials .menu { display:block; }
+  nav { display:none; order:3; width:100%; flex-direction:column; }
+  nav.open { display:flex; }
+  nav a { padding:8px 0; }
+  nav a.active { border:0; color:var(--blue); }
+}

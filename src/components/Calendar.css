@@ -11,3 +11,4 @@ td:nth-child(2) { white-space:normal; min-width:280px; }
 .round { color:var(--blue); font-weight:700; }
 .next { background:#17233a; }
 .full { display:block; padding:16px; color:var(--blue); border-top:1px solid var(--border); }
+.sports .btn.on { background:#fff; border-color:#fff; color:#08090e; }

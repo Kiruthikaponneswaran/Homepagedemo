@@ -8,3 +8,9 @@ h2.tv { border-color:var(--red); }
 .screen > img { width:100%; height:100%; object-fit:cover; border-radius:10px; }
 .screen span { position:absolute; inset:0; margin:auto; width:80px; height:80px; border-radius:50%; background:var(--red); display:grid; place-items:center; }
 .screen span img { width:36px; }
+.label { color:var(--muted); font-size:12px; font-weight:700; letter-spacing:2px; }
+.now { display:flex; flex-direction:column; gap:10px; }
+.screen { flex:1; }
+.thumb { position:relative; flex-shrink:0; }
+.thumb img { display:block; }
+.thumb i { position:absolute; right:4px; bottom:4px; background:#000a; padding:1px 5px; border-radius:4px; font-size:11px; font-style:normal; }

@@ -17,11 +17,11 @@ export default function Live() {
             <img src={u("icons/white/play.svg")} alt="Play" width="64" />
             <p>THE LIVE STREAM WILL APPEAR HERE</p>
           </div>
-          <p className="watch-on">WATCH ON · 5 FEEDS</p>
+          <p className="watch-on"><span>WATCH ON</span><span>5 FEEDS</span></p>
           <ChannelList active={channel} onSelect={setChannel} />
         </div>
         <aside>
-          <h2>EIEV TV News</h2>
+          <div className="title"><h2>EIEV TV News</h2><span className="updating">● UPDATING</span></div>
           <div className="box">
             {side.map((v, i) => (
               <article key={v.title} className={i === 0 ? "first" : ""}>

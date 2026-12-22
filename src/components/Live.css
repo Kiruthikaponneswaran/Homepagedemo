@@ -15,3 +15,7 @@ aside h3 { font-size:13px; }
 aside article.first { flex-direction:column; }
 aside article.first img { width:100%; height:auto; }
 .all { width:100%; margin-top:12px; }
+.watch-on { display:flex; justify-content:space-between; }
+aside .title { margin-bottom:14px; }
+aside .title h2 { margin:0; }
+.updating { color:#4fd1a0; font-size:11px; }

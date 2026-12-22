@@ -17,7 +17,7 @@ export default function Calendar() {
     <section className="section">
       <div className="title">
         <h2>Events Calendar <span className="btn">2026 / 27 SEASON</span></h2>
-        <div className="group">{["ENDURANCE", "JUMPING", "FLAT RACING", "CAMEL RACING"].map((s) => pick(s, sport, setSport))}</div>
+        <div className="group sports">{["ENDURANCE", "JUMPING", "FLAT RACING", "CAMEL RACING"].map((s) => pick(s, sport, setSport))}</div>
       </div>
       <div className="box">
         <div className="title bar">
