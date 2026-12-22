@@ -31,3 +31,35 @@
   .logos img { height: 60px; }
   .cols > div:first-child, .cols > div:last-child { grid-column: 1 / -1; }
 }
+@media (max-width: 600px) {
+  header .row:not(.topbar) { padding: 12px; gap: 8px; }
+  header img[alt="EIEV TV"] { height: 34px; }
+  header .row:not(.topbar) .socials { margin-left: auto; gap: 6px; }
+  header .row:not(.topbar) .socials .btn { padding: 8px; font-size: 11px; }
+}
+
+@media (max-width: 700px) {
+  /* tabs in a 2-column grid, so no scrollbars */
+  .group { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; overflow: visible; }
+  .group .btn { padding: 12px 8px; font-size: 12px; white-space: normal; }
+  .bar { padding: 14px; gap: 10px; }
+
+  /* calendar cards with more space */
+  tbody tr { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 20px 16px; }
+  tbody td { padding: 0; }
+  tbody td:nth-child(1) { width: 40%; }
+  tbody td:nth-child(5) { order: -1; margin-left: auto; }
+  tbody td:nth-child(2) { width: 100%; }
+  tbody td:nth-child(3) { width: 100%; }
+  tbody td:nth-child(4) { width: 100%; color: var(--muted); }
+  tbody td .btn { padding: 6px 10px; font-size: 11px; }
+
+  /* room for the back-to-top button */
+  footer { padding-bottom: 80px; }
+}
+
+@media (max-width: 700px) {
+  tbody td:nth-child(5) { order: 0; }
+  tbody td:nth-child(1) { order: -2; }
+  tbody td:nth-child(5) { order: -1; }
+}

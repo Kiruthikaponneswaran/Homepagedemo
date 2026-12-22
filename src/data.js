@@ -1,10 +1,10 @@
 export const videos = [
-  ["Beyond The Ride— Stories from Lebanon", "Yesterday · 5:57"],
-  ["Beyond The Ride— Stories from Argentina", "5 days ago · 4:51"],
-  ["Beyond the Ride—Stories from Syria", "5 days ago · 4:21"],
-  ["Beyond The Ride—Stories from France", "5 days ago · 4:22"],
-  ["The Official Film | H.H. Sheikha Fatima Bint...", "13 Dec 2026 · 3:48"],
-  ["Behind the Podium: Trainers of the Winning...", "2:49"],
+  ["Rider Diaries: A Morning at the Stables", "Yesterday · 5:57"],
+  ["Rider Diaries: Training for the Long Ride", "5 days ago · 4:51"],
+  ["Rider Diaries: My First Championship", "5 days ago · 4:21"],
+  ["Rider Diaries: Caring for Your Horse", "5 days ago · 4:22"],
+  ["Season Highlights: Desert Endurance", "13 Dec 2026 · 3:48"],
+  ["Trainer Talk: Preparing a Winning Team", "2:49"],
 ].map(([title, meta], i) => ({ title, meta, img: `img/v${i + 1}.jpg` }));
 
 export const channels = [
@@ -12,26 +12,25 @@ export const channels = [
   ["YAS Extra", "yas-extra"], ["AD Sports Extra", "abu-dhabi-sports"],
 ];
 
-const cup = "HH The President of United Arab Emirates Endurance";
-const uae = "UAE · Butheeb, Abu Dhabi";
+const uae = "UAE · Abu Dhabi";
 export const events = [
-  ["R100", "bh", "Sakhir, Bahrain International Endurance Village", "BRN · Bahrain", "24–26 Dec 2026", "CEI2* 120 CIM · CEI1* 100 +2"],
-  ["R101", "qa", "Doha, Mesaieed", "QAT · Qatar", "25–26 Dec 2026", "CEI2* 120"],
-  ["R102", "ae", `CEN 120 km ${cup} Cup for Private Owners`, uae, "26 Dec 2026", "CEN 120 km"],
-  ["R103", "kw", "Kabd", "KUW · Kuwait", "26 Dec 2026", "CEI2* 120 CIM · CEI1* 100"],
-  ["R104", "ae", `CEN 100 km ${cup} Cup for ladies`, uae, "27 Dec 2026", "CEN 100 km"],
-  ["R105", "us", "Dunnellon FL", "USA · United States of America", "27–28 Dec 2026", "CEI3* 160 · CEI2* 120 CIM +4"],
-  ["R106", "ae", `CEN 100 km ${cup} Giants Cup(75kg body weig...`, uae, "28 Dec 2026", "CEN 100 km"],
-  ["R107", "ae", `CEN 120 km ${cup} Cup`, uae, "29 Dec 2026", "CEN 120 km"],
+  ["R100", "bh", "Sample Desert Ride", "BRN · Bahrain", "24–26 Dec 2026", "CEI2* 120"],
+  ["R101", "qa", "Sample Coastal Challenge", "QAT · Qatar", "25–26 Dec 2026", "CEI2* 120"],
+  ["R102", "ae", "Sample Owners Cup", uae, "26 Dec 2026", "CEN 120 km"],
+  ["R103", "kw", "Sample Winter Trail", "KUW · Kuwait", "26 Dec 2026", "CEI1* 100"],
+  ["R104", "ae", "Sample Ladies Cup", uae, "27 Dec 2026", "CEN 100 km"],
+  ["R105", "us", "Sample Valley Ride", "USA · United States of America", "27–28 Dec 2026", "CEI3* 160"],
+  ["R106", "ae", "Sample Open Cup", uae, "28 Dec 2026", "CEN 100 km"],
+  ["R107", "ae", "Sample Season Final", uae, "29 Dec 2026", "CEN 120 km"],
 ].map(([round, flag, race, place, date, category]) => ({ round, flag, race, place, date, category }));
 
 export const news = [
-  "Sultan Mohammed Khalifa Al Yahyai becomes first Emirati elected FEI...",
-  "Sabrina Ibáñez becomes the first Central American to lead the FEI",
-  "Noura Al Qubaisi wins Eid Al Etihad Cup by four seconds",
-  "EIEV to host 120 km HH Sheikha Fatima bint Mubarak Ladies Endurance Cup",
-  "Disco Time comes from fifth to win the Cigar Mile at Belmont Park",
-  "EIEV App update puts live ride tracking and results in one place",
+  "Riding federation welcomes new committee members",
+  "New president shares plans for the coming season",
+  "Young rider takes the national cup in a close finish",
+  "Endurance village to host the winter ladies ride",
+  "Late charge secures victory in the feature mile",
+  "Mobile app update adds live tracking and results",
 ].map((title, i) => ({ title, img: `img/n${i + 1}.jpg` }));
 
 export const topPartners = ["eiev-village", "dotcom", "eiev-media", "alfares"];
