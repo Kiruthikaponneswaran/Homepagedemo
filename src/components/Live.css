@@ -19,3 +19,21 @@ aside article.first img { width:100%; height:auto; }
 aside .title { margin-bottom:14px; }
 aside .title h2 { margin:0; }
 .updating { color:#4fd1a0; font-size:11px; }
+
+html { scroll-behavior:smooth; }
+.live { scroll-margin-top:70px; }
+.badge { display:inline-flex; align-items:center; gap:8px; padding:7px 14px; border-radius:6px; background:#0009; border:1px solid var(--border); font-size:12px; font-weight:700; letter-spacing:1px; }
+.dot { width:8px; height:8px; flex-shrink:0; border-radius:50%; background:#ff4757; animation:blink 1.4s infinite; }
+.watch .dot { background:#fff; }
+@keyframes blink { 0% { box-shadow:0 0 0 0 #ff4757aa; } 50% { opacity:.35; } 100% { box-shadow:0 0 0 8px #ff475700; } }
+.player { background:radial-gradient(circle at 50% 45%,#1d2a4a,#0b0e17 70%); border-radius:10px 10px 0 0; }
+.now-on { position:absolute; top:16px; right:16px; letter-spacing:0; font-weight:400; }
+.play { width:76px; height:76px; border:0; border-radius:50%; background:var(--red); display:grid; place-items:center; box-shadow:0 0 0 12px #bd333f33; }
+.play img { width:30px; }
+.bars { display:flex; align-items:flex-end; gap:5px; height:28px; }
+.bars i { width:5px; height:100%; background:var(--blue); animation:bar .8s ease-in-out infinite alternate; }
+.bars i:nth-child(2n) { animation-delay:.3s; }
+.bars i:nth-child(3n) { animation-delay:.55s; }
+@keyframes bar { from { height:20%; } }
+.btn:hover,.box article:hover { border-color:var(--blue); }
+@media (prefers-reduced-motion:reduce) { .dot,.bars i { animation:none; } html { scroll-behavior:auto; } }

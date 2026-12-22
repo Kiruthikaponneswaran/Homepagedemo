@@ -6,16 +6,20 @@ import "./Live.css";
 
 export default function Live() {
   const [channel, setChannel] = useState("YAS TV");
+  const [playing, setPlaying] = useState(false);
   const side = [...videos.slice(0, 5), news[0]];
   return (
     <>
-      <div className="row status"><span className="btn">● OFF AIR</span> MY TIME <b>{new Date().toTimeString().slice(0, 5)}</b></div>
-      <section className="section live">
+      <div className="row status"><span className="badge"><span className="dot" /> LIVE NOW</span><span>MY TIME <b>{new Date().toTimeString().slice(0, 5)}</b></span></div>
+      <section className="section live" id="live">
         <div className="box">
           <div className="player">
-            <span className="btn tag">● OFF AIR &nbsp; Watching: <b>{channel}</b></span>
-            <img src={u("icons/white/play.svg")} alt="Play" width="64" />
-            <p>THE LIVE STREAM WILL APPEAR HERE</p>
+            <span className="badge tag"><span className="dot" /> LIVE</span>
+            <span className="badge now-on">Watching: <b>{channel}</b></span>
+            <button className="play" aria-label="Play" onClick={() => setPlaying(!playing)}>
+              <img src={u(`icons/white/${playing ? "close" : "play-filled"}.svg`)} alt="" />
+            </button>
+            {playing ? <div className="bars"><i /><i /><i /><i /><i /></div> : <p>TAP TO WATCH THE LIVE PREVIEW</p>}
           </div>
           <p className="watch-on"><span>WATCH ON</span><span>5 FEEDS</span></p>
           <ChannelList active={channel} onSelect={setChannel} />
