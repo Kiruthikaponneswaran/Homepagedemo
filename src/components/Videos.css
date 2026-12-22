@@ -1,0 +1,10 @@
+h2.tv { border-color:var(--red); }
+.videos { display:grid; grid-template-columns:1fr 3.4fr; gap:28px; }
+.playlist { display:flex; flex-direction:column; gap:10px; }
+.playlist .btn { display:flex; align-items:center; gap:14px; text-align:left; }
+.playlist img { width:110px; height:62px; object-fit:cover; border-radius:6px; }
+.playlist .current { border-color:var(--red); background:#1a0c12; }
+.screen { position:relative; }
+.screen > img { width:100%; height:100%; object-fit:cover; border-radius:10px; }
+.screen span { position:absolute; inset:0; margin:auto; width:80px; height:80px; border-radius:50%; background:var(--red); display:grid; place-items:center; }
+.screen span img { width:36px; }
