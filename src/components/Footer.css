@@ -1,0 +1,15 @@
+h2.plain { border:0; padding:0; }
+.top-logos,.logos { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:80px; }
+.top-logos { padding-top:30px; }
+.top-logos img { height:110px; }
+.logos { display:grid; grid-template-columns:repeat(6,1fr); gap:30px; justify-items:center; background:var(--panel); }
+.logos img { height:90px; max-width:100%; object-fit:contain; }
+.cols { display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr 1.3fr; gap:30px; }
+.cols a { display:block; margin-top:16px; }
+.join { display:flex; gap:8px; margin-top:14px; }
+.join input { min-width:0; flex:1; }
+@media (max-width:900px) {
+  .live,.videos,.news { grid-template-columns:1fr; }
+  .channels,.logos { grid-template-columns:repeat(3,1fr); }
+  .cols { grid-template-columns:1fr 1fr; }
+}
